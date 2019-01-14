@@ -1,1 +1,1 @@
-Welcome to the Runner wiki!
+Bem vindo a página home do Runner!
